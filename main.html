@@ -1,0 +1,473 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Show Your Achievements</title>
+    <meta
+      name="description"
+      content="Open black-and-gold student achievement grid with real photos, embedded videos, PDFs, and exportable student achievement files."
+    />
+    <meta property="og:title" content="Show Your Achievements" />
+    <meta
+      property="og:description"
+      content="Open black-and-gold student achievement grid with real photos, embedded videos, PDFs, and exportable student achievement files."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="side.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <!-- Top Bar: 3 Zones -->
+      <header class="top-bar no-print">
+        <div class="container top-bar-inner">
+          <a href="#top" id="brandHomeLink" class="brand-lockup">
+            <svg width="36" height="36" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+              <defs>
+                <linearGradient id="goldMain" x1="8" y1="6" x2="56" y2="58" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#FFF0B8" />
+                  <stop offset="45%" stop-color="#D4AF37" />
+                  <stop offset="100%" stop-color="#8F6B18" />
+                </linearGradient>
+                <radialGradient id="obsidianBg" cx="50%" cy="35%" r="65%">
+                  <stop offset="0%" stop-color="#1B1B20" />
+                  <stop offset="100%" stop-color="#050507" />
+                </radialGradient>
+              </defs>
+              <circle cx="32" cy="32" r="30" fill="url(#obsidianBg)" stroke="url(#goldMain)" stroke-width="1.75" />
+              <circle cx="32" cy="32" r="25.5" stroke="url(#goldMain)" stroke-opacity="0.42" stroke-width="0.75" />
+              <path d="M17.5 44C12.8 37.8 12.2 28.5 16.5 21.2C18.4 17.9 21.1 15.5 24 14.2" stroke="url(#goldMain)" stroke-width="1.3" stroke-linecap="round" />
+              <path d="M46.5 44C51.2 37.8 51.8 28.5 47.5 21.2C45.6 17.9 42.9 15.5 40 14.2" stroke="url(#goldMain)" stroke-width="1.3" stroke-linecap="round" />
+              <path d="M14.2 34.5L18 33.2M13.8 28.5L17.6 28.4M15.8 22.5L19.4 23.6" stroke="url(#goldMain)" stroke-width="1.2" stroke-linecap="round" />
+              <path d="M49.8 34.5L46 33.2M50.2 28.5L46.4 28.4M48.2 22.5L44.6 23.6" stroke="url(#goldMain)" stroke-width="1.2" stroke-linecap="round" />
+              <path d="M32 10.5L33.7 15.3L38.5 17L33.7 18.7L32 23.5L30.3 18.7L25.5 17L30.3 15.3L32 10.5Z" fill="url(#goldMain)" />
+              <path d="M22.5 46L32 24.5L41.5 46" stroke="url(#goldMain)" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" />
+              <path d="M25.6 39.2H38.4" stroke="url(#goldMain)" stroke-width="1.6" stroke-linecap="round" />
+              <path d="M20 49.5H44" stroke="url(#goldMain)" stroke-width="1.2" stroke-linecap="round" />
+            </svg>
+            <span class="brand-wordmark">Show Your Achievements</span>
+          </a>
+
+          <nav class="top-nav">
+            <a href="#cohort-grid" class="nav-link" data-nav="grid">Student Grid</a>
+            <button type="button" id="navMyFileBtn" class="nav-link nav-link-btn">My File</button>
+            <a href="#media-formats" class="nav-link" data-nav="formats">Media Formats</a>
+            <a href="#export-guide" class="nav-link" data-nav="export">Export Dossier</a>
+          </nav>
+
+          <button type="button" id="topPrimaryActionBtn" class="btn btn-gold">
+            Create My Cell
+          </button>
+        </div>
+      </header>
+
+      <main class="main-content">
+        <!-- Directory Grid View -->
+        <div id="directoryView">
+          <section class="container hero-section">
+            <div class="hero-split">
+              <div class="hero-copy">
+                <div>
+                  <div class="kicker-line">
+                    <span>STUDENT ACHIEVEMENT ARCHIVE</span>
+                    <span class="sep" aria-hidden="true">·</span>
+                    <span>BLACK &amp; GOLD EDITION</span>
+                  </div>
+                  <h1 class="hero-title">
+                    <span class="gold-text">Show Your Achievements</span> in One Personal File
+                  </h1>
+                  <p class="hero-lead">
+                    Enter freely without permission or login barriers—create your personal student cell, upload real photos, videos, and PDF documents, and present everything you accomplished in an organized grid ready to export.
+                  </p>
+                </div>
+
+                <div class="hero-actions">
+                  <button type="button" id="heroPrimaryBtn" class="btn btn-gold btn-lg">
+                    Create Your Student Cell
+                  </button>
+                  <a href="#cohort-grid" class="btn btn-outline btn-lg">
+                    Browse Student Grid
+                  </a>
+                </div>
+              </div>
+
+              <div class="hero-media-wrap">
+                <div class="hero-media-card">
+                  <img
+                    src="/src/assets/images/hero_showcase_archive_1797160393859.jpg"
+                    alt="Black and gold architectural student achievement gallery"
+                    referrerpolicy="no-referrer"
+                    class="hero-media-img"
+                  />
+                  <div class="hero-media-scrim"></div>
+                  <div class="hero-media-caption">
+                    <div>
+                      <p class="mono-kicker">OPEN STUDENT ARCHIVE</p>
+                      <p class="hero-media-subtitle">Photos · Videos · PDF Files</p>
+                    </div>
+                    <svg width="42" height="42" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+                      <circle cx="32" cy="32" r="30" fill="#09090B" stroke="#D4AF37" stroke-width="1.75" />
+                      <path d="M32 10.5L33.7 15.3L38.5 17L33.7 18.7L32 23.5L30.3 18.7L25.5 17L30.3 15.3L32 10.5Z" fill="#D4AF37" />
+                      <path d="M22.5 46L32 24.5L41.5 46M25.6 39.2H38.4M20 49.5H44" stroke="#D4AF37" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- 4-Column Metric Strip -->
+            <div class="metrics-strip">
+              <div class="metric-card">
+                <div id="metricStudents" class="metric-value">0</div>
+                <div class="metric-label">Student Cells</div>
+              </div>
+              <div class="metric-card">
+                <div id="metricPhotos" class="metric-value">0</div>
+                <div class="metric-label">Uploaded Photos</div>
+              </div>
+              <div class="metric-card">
+                <div id="metricVideos" class="metric-value">0</div>
+                <div class="metric-label">Uploaded Videos</div>
+              </div>
+              <div class="metric-card">
+                <div id="metricPdfs" class="metric-value">0</div>
+                <div class="metric-label">Uploaded PDF Files</div>
+              </div>
+            </div>
+          </section>
+
+          <!-- Marquee Ribbon -->
+          <div class="marquee-ribbon">
+            <div class="marquee-track">
+              <span>SHOW YOUR ACHIEVEMENTS · REAL STUDENT UPLOADS · PHOTOS · VIDEOS · PDF DOCUMENTS · EXPORTABLE STUDENT FILES</span>
+              <span>SHOW YOUR ACHIEVEMENTS · REAL STUDENT UPLOADS · PHOTOS · VIDEOS · PDF DOCUMENTS · EXPORTABLE STUDENT FILES</span>
+            </div>
+          </div>
+
+          <!-- Student Cells Grid Section -->
+          <section id="cohort-grid" class="container section-block">
+            <div class="section-header-row">
+              <div>
+                <span class="mono-kicker">STUDENT CELLS GRID</span>
+                <h2 class="section-title">Published Student Achievement Files</h2>
+                <p class="section-desc">
+                  Every student has a cell containing everything they exported in grid format. Click any item to inspect or open their complete profile file.
+                </p>
+              </div>
+              <div id="workspaceBar" class="workspace-bar"></div>
+            </div>
+
+            <div class="toolbar-row">
+              <div class="segmented-tabs" id="gridMediaTabs" role="tablist" aria-label="Filter student cells by media type">
+                <button type="button" class="tab-btn active" data-filter="all">All Cells</button>
+                <button type="button" class="tab-btn" data-filter="photo">With Photos</button>
+                <button type="button" class="tab-btn" data-filter="video">With Videos</button>
+                <button type="button" class="tab-btn" data-filter="pdf">With PDFs</button>
+              </div>
+
+              <div class="search-wrap">
+                <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <circle cx="11" cy="11" r="8" />
+                  <path d="m21 21-4.3-4.3" />
+                </svg>
+                <input
+                  type="text"
+                  id="gridSearchInput"
+                  class="search-input"
+                  placeholder="Search students, roll ID, or artifacts..."
+                  aria-label="Search students or achievements"
+                />
+              </div>
+            </div>
+
+            <div id="studentGrid" class="student-grid"></div>
+          </section>
+
+          <!-- Media Formats Overview -->
+          <section id="media-formats" class="formats-band">
+            <div class="container">
+              <span class="mono-kicker">SUPPORTED FORMATS</span>
+              <h2 class="section-title">Upload Real Photos, Videos &amp; PDFs</h2>
+
+              <div class="formats-grid">
+                <article class="format-card">
+                  <div class="format-icon">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                      <rect x="3" y="3" width="18" height="18" rx="2" />
+                      <circle cx="9" cy="9" r="2" />
+                      <path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21" />
+                    </svg>
+                  </div>
+                  <h3 class="format-title">01. High-Resolution Photos</h3>
+                  <p class="format-desc">
+                    Upload project photographs, award ceremonies, prototypes, and artwork with instant fullscreen inspection.
+                  </p>
+                </article>
+
+                <article class="format-card">
+                  <div class="format-icon">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                      <rect x="2" y="4" width="20" height="16" rx="2" />
+                      <path d="m10 9 5 3-5 3V9Z" />
+                    </svg>
+                  </div>
+                  <h3 class="format-title">02. Embedded Videos</h3>
+                  <p class="format-desc">
+                    Upload MP4, WebM, or MOV videos to play presentations, project demos, and recitals right inside your profile grid.
+                  </p>
+                </article>
+
+                <article class="format-card">
+                  <div class="format-icon">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                      <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                      <path d="M14 2v6h6M16 13H8M16 17H8M10 9H8" />
+                    </svg>
+                  </div>
+                  <h3 class="format-title">03. PDF Documents</h3>
+                  <p class="format-desc">
+                    Upload certificates, transcripts, research papers, and reports so visitors can read or download them directly.
+                  </p>
+                </article>
+              </div>
+            </div>
+          </section>
+
+          <!-- Export Guide Banner -->
+          <section id="export-guide" class="container section-block">
+            <div class="export-banner">
+              <div>
+                <span class="mono-kicker">PORTABLE ARCHIVE</span>
+                <h2 class="section-title">One Complete File Per Student</h2>
+                <p class="section-desc">
+                  Every student cell includes an Export File button that bundles your portrait, honors, photos, videos, and PDFs into one standalone black-and-gold HTML file or printable PDF folio.
+                </p>
+              </div>
+              <button type="button" id="exportBannerActionBtn" class="btn btn-gold btn-lg">
+                Create My Student Cell
+              </button>
+            </div>
+          </section>
+        </div>
+
+        <!-- Dedicated Responsive Student Profile View -->
+        <div id="profileView" class="container section-block hidden">
+          <div class="profile-topbar no-print">
+            <button type="button" id="backToGridBtn" class="btn btn-ghost">
+              ← Back to Student Grid
+            </button>
+            <div class="profile-actions">
+              <button type="button" id="editProfileBtn" class="btn btn-ghost hidden">
+                Edit Profile
+              </button>
+              <button type="button" id="profileAddAchBtn" class="btn btn-gold hidden">
+                + Add Achievement
+              </button>
+              <button type="button" id="printProfileBtn" class="btn btn-ghost">
+                Print Folio
+              </button>
+              <button type="button" id="exportProfileBtn" class="btn btn-outline">
+                Export Complete File
+              </button>
+            </div>
+          </div>
+
+          <section id="profileMasthead" class="profile-masthead"></section>
+
+          <div class="toolbar-row no-print">
+            <div class="segmented-tabs" id="profileMediaTabs" role="tablist" aria-label="Filter student artifacts">
+              <button type="button" class="tab-btn active" data-pfilter="all">All</button>
+              <button type="button" class="tab-btn" data-pfilter="photo">Photos</button>
+              <button type="button" class="tab-btn" data-pfilter="video">Videos</button>
+              <button type="button" class="tab-btn" data-pfilter="pdf">PDFs</button>
+            </div>
+
+            <div class="profile-controls-right">
+              <div class="search-wrap">
+                <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <circle cx="11" cy="11" r="8" />
+                  <path d="m21 21-4.3-4.3" />
+                </svg>
+                <input
+                  type="text"
+                  id="profileSearchInput"
+                  class="search-input"
+                  placeholder="Search student file..."
+                  aria-label="Search student achievements"
+                />
+              </div>
+
+              <div class="segmented-tabs" id="profileLayoutTabs">
+                <button type="button" class="tab-btn active" data-layout="unified">Unified Grid</button>
+                <button type="button" class="tab-btn" data-layout="grouped">By Format</button>
+              </div>
+            </div>
+          </div>
+
+          <div id="profileMediaContainer"></div>
+        </div>
+      </main>
+
+      <!-- Quiet Footer -->
+      <footer class="site-footer no-print">
+        <div class="container footer-inner">
+          <div class="brand-lockup">
+            <svg width="26" height="26" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+              <circle cx="32" cy="32" r="30" fill="#09090B" stroke="#D4AF37" stroke-width="1.75" />
+              <path d="M22.5 46L32 24.5L41.5 46M25.6 39.2H38.4M20 49.5H44" stroke="#D4AF37" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+            <span class="brand-wordmark footer-wordmark">Show Your Achievements</span>
+          </div>
+          <div class="footer-links">
+            <a href="#cohort-grid">Student Cells</a>
+            <span aria-hidden="true">·</span>
+            <a href="#media-formats">Photos, Videos &amp; PDFs</a>
+            <span aria-hidden="true">·</span>
+            <span>Show Your Achievements © 2026</span>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <!-- Create / Edit Student Cell Modal -->
+    <div id="studentModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="studentModalTitle">
+      <div class="modal-card">
+        <div class="modal-header">
+          <h2 id="studentModalTitle" class="modal-title">Create Student Cell</h2>
+          <button type="button" class="modal-close" data-close-modal="studentModal" aria-label="Close modal">✕</button>
+        </div>
+        <form id="studentForm" class="modal-body">
+          <div id="studentFormError" class="form-error hidden"></div>
+          <div class="form-grid-2">
+            <div class="form-field">
+              <label for="inputFullName">Full Name</label>
+              <input id="inputFullName" type="text" required maxlength="80" placeholder="e.g. Layla Hassan" />
+            </div>
+            <div class="form-field">
+              <label for="inputRollNumber">Student Roll / Archive ID</label>
+              <input id="inputRollNumber" type="text" required maxlength="32" class="mono-input" placeholder="AF-2026-104" />
+            </div>
+          </div>
+
+          <div class="form-field">
+            <label for="inputCohort">Cohort / Year</label>
+            <input id="inputCohort" type="text" required maxlength="40" value="Class of 2026" placeholder="Class of 2026" />
+          </div>
+
+          <div class="form-field">
+            <label for="inputHonor">Featured Distinction (Optional)</label>
+            <input id="inputHonor" type="text" maxlength="120" placeholder="e.g. Dean Honors List · National Robotics Finalist" />
+          </div>
+
+          <div class="form-field">
+            <label>Portrait Photo (Optional)</label>
+            <div class="file-inline-row">
+              <label class="btn btn-outline file-label">
+                <span id="avatarUploadText">Upload Portrait</span>
+                <input id="inputAvatarFile" type="file" accept="image/jpeg,image/png,image/webp" hidden />
+              </label>
+              <span id="avatarStatusText" class="muted-small"></span>
+            </div>
+          </div>
+
+          <div class="form-field">
+            <label for="inputBio">Summary Bio</label>
+            <textarea id="inputBio" rows="3" maxlength="600" placeholder="Summarize your projects, awards, and milestones..."></textarea>
+          </div>
+
+          <div class="modal-footer-actions">
+            <button type="button" class="btn btn-ghost" data-close-modal="studentModal">Cancel</button>
+            <button type="submit" id="saveStudentBtn" class="btn btn-gold">Create Student Cell</button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- Add Achievement Modal -->
+    <div id="achievementModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="achModalTitle">
+      <div class="modal-card">
+        <div class="modal-header">
+          <div>
+            <h2 id="achModalTitle" class="modal-title">Export Achievement to File</h2>
+            <p id="achModalStudentName" class="muted-small"></p>
+          </div>
+          <button type="button" class="modal-close" data-close-modal="achievementModal" aria-label="Close modal">✕</button>
+        </div>
+        <form id="achievementForm" class="modal-body">
+          <div id="achFormError" class="form-error hidden"></div>
+
+          <div class="form-field">
+            <label>Upload Photo, Video, or PDF Document</label>
+            <label class="dropzone" for="inputMediaFile">
+              <span class="dropzone-icon">↑</span>
+              <span id="mediaUploadLabel" class="dropzone-title">Choose a Photo (.jpg, .png), Video (.mp4, .webm), or PDF (.pdf)</span>
+              <span id="mediaUploadMeta" class="mono-kicker hidden"></span>
+              <input
+                id="inputMediaFile"
+                type="file"
+                accept="image/jpeg,image/png,image/webp,image/gif,video/mp4,video/webm,video/quicktime,application/pdf"
+                hidden
+              />
+            </label>
+          </div>
+
+          <div class="form-field">
+            <label for="inputAchTitle">Achievement Title</label>
+            <input id="inputAchTitle" type="text" required maxlength="120" placeholder="e.g. Autonomous Drone Thesis Paper" />
+          </div>
+
+          <div class="form-grid-2">
+            <div class="form-field">
+              <label for="inputAchCategory">Category</label>
+              <input id="inputAchCategory" type="text" required maxlength="50" value="Research &amp; Honors" />
+            </div>
+            <div class="form-field">
+              <label for="inputAchDate">Achievement Date</label>
+              <input id="inputAchDate" type="date" required class="mono-input" />
+            </div>
+          </div>
+
+          <div class="form-field">
+            <label for="inputAchDesc">Description</label>
+            <textarea id="inputAchDesc" rows="3" maxlength="600" placeholder="Describe what you built, presented, or earned..."></textarea>
+          </div>
+
+          <div class="modal-footer-actions">
+            <button type="button" class="btn btn-ghost" data-close-modal="achievementModal">Cancel</button>
+            <button type="submit" id="saveAchBtn" class="btn btn-gold" disabled>Save to Student Cell</button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- Fullscreen Media Lightbox Modal -->
+    <div id="lightboxModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle">
+      <div class="lightbox-card">
+        <div class="modal-header">
+          <div class="lightbox-head-meta">
+            <div id="lightboxKicker" class="mono-kicker"></div>
+            <h3 id="lightboxTitle" class="modal-title"></h3>
+          </div>
+          <div class="lightbox-head-actions">
+            <a id="lightboxDownloadBtn" href="#" download class="btn btn-outline">Download</a>
+            <button type="button" class="modal-close" data-close-modal="lightboxModal" aria-label="Close viewer">✕</button>
+          </div>
+        </div>
+        <div id="lightboxViewport" class="lightbox-viewport"></div>
+        <div class="lightbox-footer">
+          <p id="lightboxDesc" class="lightbox-desc"></p>
+          <span id="lightboxFileInfo" class="mono-kicker"></span>
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="stucture.js"></script>
+  </body>
+</html>
